@@ -14,6 +14,7 @@ assumption number (B1–B21, report Table 2.1) it implements.
 | File | What it is |
 |---|---|
 | `wp5_buckling_analysis.py` | The WP5 analysis. **All inputs are in SECTION 1 at the top.** |
+| `wp5_buckling_analysis_iterated.py` | Same analysis with the **iterated** design values from the WP4.2 stiffness solver (16 Dec). Imports the method from `wp5_buckling_analysis.py`, so only the designs differ. Writes to `WP5_output_iterated/`. Status: Designs 1 and 2 pass, Design 3 fails inboard. |
 | `wp4_1_final.py` | WP4.1 internal-load model, copied unchanged from [WP4-wingbox-design](https://github.com/antitheplayer/WP4-wingbox-design) (commit `b2253af`). |
 | `MainWing_a=*.csv` | XFLR5 spanwise data used by the load model. |
 

@@ -1,4 +1,4 @@
-WP5_output/
+WP5_output*/
 __pycache__/
 *.pyc
 .DS_Store
